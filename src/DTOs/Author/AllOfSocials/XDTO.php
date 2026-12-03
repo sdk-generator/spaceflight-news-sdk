@@ -7,19 +7,22 @@ namespace SpaceflightNewsSDK\DTOs\Author\AllOfSocials;
 final class XDTO extends \Dmorenof\SdkRuntime\AnyOf
 {
     protected const array TYPES = ['string', 'string'];
-    protected const array BRANCH_SCHEMAS = [
+    protected const array SELECTOR = [
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 200,
             ],
         ],
         [
-            'kind' => 'string',
+            'json' => [
+                'string',
+            ],
             'rules' => [
                 'maxLength' => 0,
             ],
         ],
     ];
-    protected const array SCHEMA_DEFINITIONS = [];
 }
