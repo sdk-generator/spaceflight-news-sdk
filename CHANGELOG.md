@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.1.1] — 2026-12-03
+
+New package name: `sdk-generator/spaceflight-news-sdk`. The repository moved to the [sdk-generator](https://github.com/sdk-generator) organization; install it with `composer require sdk-generator/spaceflight-news-sdk`. The package declares `replace: dmorenof/spaceflight-news-sdk`, and `dmorenof/spaceflight-news-sdk` is abandoned in favour of the new name. Requires `sdk-generator/sdk-runtime` `^1.15.0` (the new name of `dmorenof/sdk-runtime`). The namespace and the code are unchanged.
+
 ## [0.1.0] — 2026-11-25
 
 First version, generated with sdk-generator 1.15.4 on sdk-runtime 1.14.1 from the contract in `contract/` (the OpenAPI document of the Spaceflight News API, three corrections listed in `NOTICE.md`). Checked against the contract (strict generation, PHPStan at the maximum level, serialization of requests) and run against the live service: the version info, articles, blogs and reports (900 items), an article by id and a 404.
