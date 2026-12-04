@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\DTOs;
 
-final class Blog extends \Dmorenof\SdkRuntime\DTO
+final class Blog extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'authors',
@@ -81,12 +81,12 @@ final class Blog extends \Dmorenof\SdkRuntime\DTO
     protected function assignMember(string $name, mixed $value): void
     {
         match ($name) {
-            'authors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->authors = new \SpaceflightNewsSDK\Collections\Article\AuthorsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Author::class)) : parent::assignMember($name, $value),
-            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \SpaceflightNewsSDK\Collections\Article\EventsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Event::class)) : parent::assignMember($name, $value),
+            'authors' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->authors = new \SpaceflightNewsSDK\Collections\Article\AuthorsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Author::class)) : parent::assignMember($name, $value),
+            'events' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->events = new \SpaceflightNewsSDK\Collections\Article\EventsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Event::class)) : parent::assignMember($name, $value),
             'featured' => is_bool($value) ? $this->featured = $value : parent::assignMember($name, $value),
             'id' => is_int($value) ? $this->id = $value : parent::assignMember($name, $value),
             'image_url' => is_string($value) ? $this->image_url = $value : parent::assignMember($name, $value),
-            'launches' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->launches = new \SpaceflightNewsSDK\Collections\Article\LaunchesCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Launch::class)) : parent::assignMember($name, $value),
+            'launches' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->launches = new \SpaceflightNewsSDK\Collections\Article\LaunchesCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Launch::class)) : parent::assignMember($name, $value),
             'news_site' => is_string($value) ? $this->news_site = $value : parent::assignMember($name, $value),
             'published_at' => is_string($value) ? $this->published_at = $value : parent::assignMember($name, $value),
             'summary' => is_string($value) ? $this->summary = $value : parent::assignMember($name, $value),

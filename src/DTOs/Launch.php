@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\DTOs;
 
-final class Launch extends \Dmorenof\SdkRuntime\DTO
+final class Launch extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'launch_id',

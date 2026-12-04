@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\DTOs\Author\AllOfSocials;
 
-final class XDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class XDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', 'string'];
     protected const array SELECTOR = [

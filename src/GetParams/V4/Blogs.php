@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\GetParams\V4;
 
-final class Blogs extends \Dmorenof\SdkRuntime\DTO
+final class Blogs extends \SDKGenerator\Runtime\DTO
 {
     public const array OPERATION_FIELDS = [
         'path' => [],

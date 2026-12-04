@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\DTOs\Paginated;
 
-final class ArticleList extends \Dmorenof\SdkRuntime\DTO
+final class ArticleList extends \SDKGenerator\Runtime\DTO
 {
     public const array REQUIRED_FIELDS = [
         'count',
@@ -33,7 +33,7 @@ final class ArticleList extends \Dmorenof\SdkRuntime\DTO
             'count' => is_int($value) ? $this->count = $value : parent::assignMember($name, $value),
             'next' => $value === null || is_string($value) ? $this->next = $value : parent::assignMember($name, $value),
             'previous' => $value === null || is_string($value) ? $this->previous = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \SpaceflightNewsSDK\Collections\Paginated\ArticleList\ResultsCollection(\Dmorenof\SdkRuntime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Article::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \SpaceflightNewsSDK\Collections\Paginated\ArticleList\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Article::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

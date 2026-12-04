@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\DTOs\Author;
 
-final class SocialsDTO extends \Dmorenof\SdkRuntime\DTO
+final class SocialsDTO extends \SDKGenerator\Runtime\DTO
 {
     public \SpaceflightNewsSDK\DTOs\Author\AllOfSocials\BlueskyDTO $bluesky;
     public \SpaceflightNewsSDK\DTOs\Author\AllOfSocials\InstagramDTO $instagram;
