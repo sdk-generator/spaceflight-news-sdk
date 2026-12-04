@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\Collections\Article;
 
-/** @extends \Dmorenof\SdkRuntime\TypedArray<\SpaceflightNewsSDK\DTOs\Author> */
-final class AuthorsCollection extends \Dmorenof\SdkRuntime\TypedArray
+/** @extends \SDKGenerator\Runtime\TypedArray<\SpaceflightNewsSDK\DTOs\Author> */
+final class AuthorsCollection extends \SDKGenerator\Runtime\TypedArray
 {
     protected string $expected_type = \SpaceflightNewsSDK\DTOs\Author::class;
 }

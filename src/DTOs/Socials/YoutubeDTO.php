@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\DTOs\Socials;
 
-final class YoutubeDTO extends \Dmorenof\SdkRuntime\AnyOf
+final class YoutubeDTO extends \SDKGenerator\Runtime\AnyOf
 {
     protected const array TYPES = ['string', 'string'];
     protected const array SELECTOR = [
