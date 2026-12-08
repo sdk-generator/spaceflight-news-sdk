@@ -34,16 +34,14 @@ composer require sdk-generator/spaceflight-news-sdk
 ```php
 <?php
 use SpaceflightNewsSDK\Configuration;
-use SpaceflightNewsSDK\GetParams\V4\Articles as ArticleFilters;
+use SpaceflightNewsSDK\Params\Query\V4\Articles\Get as ArticleFilters;
 use SpaceflightNewsSDK\SpaceflightNewsAPISDK;
 use SpaceflightNewsSDK\V4\Articles;
 
 $configuration = new Configuration();
 SpaceflightNewsAPISDK::configure($configuration);
 
-$filters = new ArticleFilters();
-$filters->search = 'starship';
-$filters->limit = 5;
+$filters = new ArticleFilters(search: 'starship', limit: 5);
 
 foreach (Articles::get($filters)->results as $article) {
     echo $article->published_at, ' ', $article->news_site, ': ', $article->title, "\n";
@@ -85,7 +83,7 @@ try {
 
 - The contract the service publishes differs from what it answers in three places; the SDK follows the corrected contract (see NOTICE.md).
 - The API is free to use; consider supporting The Space Devs.
-- Version `0.1.0` is a first release: the API of the SDK follows the contract, and a regenerated contract can rename classes. Pin a version.
+- The public SDK follows the API contract. Pin a compatible version and review the changelog before upgrading.
 - The SDK has been checked against its contract (generation, static analysis, serialization of requests); it has not been run against the live service unless the section above says so. Use test credentials first.
 
 ## Documentation
