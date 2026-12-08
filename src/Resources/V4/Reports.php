@@ -13,15 +13,12 @@ final class Reports extends \SpaceflightNewsSDK\Client
             [],
         ],
         'responseType' => '\\SpaceflightNewsSDK\\DTOs\\Paginated\\ReportList',
-        'querySerialization' => [
-            'ordering' => 'csv',
-        ],
     ];
 
-    public function get(?\SpaceflightNewsSDK\GetParams\V4\Reports $params = null): \SpaceflightNewsSDK\DTOs\Paginated\ReportList
+    public function get(?\SpaceflightNewsSDK\Params\Query\V4\Reports\Get $query = null): \SpaceflightNewsSDK\DTOs\Paginated\ReportList
     {
         /** @var \SpaceflightNewsSDK\DTOs\Paginated\ReportList $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -37,7 +34,7 @@ final class Reports extends \SpaceflightNewsSDK\Client
     public function getById(int $id): \SpaceflightNewsSDK\DTOs\Report
     {
         /** @var \SpaceflightNewsSDK\DTOs\Report $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 }

@@ -7,9 +7,9 @@ namespace SpaceflightNewsSDK\V4;
 final class Reports extends \SpaceflightNewsSDK\SpaceflightNewsAPISDK
 {
     /** GET /v4/reports/ [operationId: reports_list] */
-    public static function get(?\SpaceflightNewsSDK\GetParams\V4\Reports $params = null): \SpaceflightNewsSDK\DTOs\Paginated\ReportList
+    public static function get(?\SpaceflightNewsSDK\Params\Query\V4\Reports\Get $query = null): \SpaceflightNewsSDK\DTOs\Paginated\ReportList
     {
-        return self::client()->resource(\SpaceflightNewsSDK\Resources\V4\Reports::class)->get($params);
+        return self::client()->resource(\SpaceflightNewsSDK\Resources\V4\Reports::class)->get($query);
     }
 
     /** GET /v4/reports/{id}/ [operationId: reports_retrieve] */

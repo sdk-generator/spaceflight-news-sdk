@@ -18,7 +18,7 @@ final class Info extends \SpaceflightNewsSDK\Client
     public function get(): \SpaceflightNewsSDK\DTOs\Info
     {
         /** @var \SpaceflightNewsSDK\DTOs\Info $result */
-        $result = $this->executeOperation(self::operation(self::GET));
+        $result = $this->executeInputs(self::operation(self::GET));
         return $result;
     }
 }

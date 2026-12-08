@@ -13,17 +13,12 @@ final class Blogs extends \SpaceflightNewsSDK\Client
             [],
         ],
         'responseType' => '\\SpaceflightNewsSDK\\DTOs\\Paginated\\BlogList',
-        'querySerialization' => [
-            'event' => 'csv',
-            'launch' => 'csv',
-            'ordering' => 'csv',
-        ],
     ];
 
-    public function get(?\SpaceflightNewsSDK\GetParams\V4\Blogs $params = null): \SpaceflightNewsSDK\DTOs\Paginated\BlogList
+    public function get(?\SpaceflightNewsSDK\Params\Query\V4\Blogs\Get $query = null): \SpaceflightNewsSDK\DTOs\Paginated\BlogList
     {
         /** @var \SpaceflightNewsSDK\DTOs\Paginated\BlogList $result */
-        $result = $this->executeArguments(self::operation(self::GET), parameters: $params);
+        $result = $this->executeInputs(self::operation(self::GET), query: $query);
         return $result;
     }
 
@@ -39,7 +34,7 @@ final class Blogs extends \SpaceflightNewsSDK\Client
     public function getById(int $id): \SpaceflightNewsSDK\DTOs\Blog
     {
         /** @var \SpaceflightNewsSDK\DTOs\Blog $result */
-        $result = $this->executeArguments(self::operation(self::GET_BY_ID), path: ['id' => $id]);
+        $result = $this->executeInputs(self::operation(self::GET_BY_ID), path: ['id' => $id]);
         return $result;
     }
 }
