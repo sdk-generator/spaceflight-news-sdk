@@ -25,7 +25,7 @@ final class ArticleList extends \SDKGenerator\Runtime\DTO
      * Format: uri
      */
     public ?string $previous;
-    public \SpaceflightNewsSDK\Collections\Paginated\ArticleList\ResultsCollection $results;
+    public \SpaceflightNewsSDK\Collections\ArticleArray $results;
 
     protected function assignMember(string $name, mixed $value): void
     {
@@ -33,7 +33,7 @@ final class ArticleList extends \SDKGenerator\Runtime\DTO
             'count' => is_int($value) ? $this->count = $value : parent::assignMember($name, $value),
             'next' => $value === null || is_string($value) ? $this->next = $value : parent::assignMember($name, $value),
             'previous' => $value === null || is_string($value) ? $this->previous = $value : parent::assignMember($name, $value),
-            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \SpaceflightNewsSDK\Collections\Paginated\ArticleList\ResultsCollection(\SDKGenerator\Runtime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Article::class)) : parent::assignMember($name, $value),
+            'results' => is_array($value) && array_is_list($value) && array_all($value, static fn (mixed $item): bool => $item instanceof \stdClass) ? $this->results = new \SpaceflightNewsSDK\Collections\ArticleArray(\SDKGenerator\Runtime\Hydrator::models($value, \SpaceflightNewsSDK\DTOs\Article::class)) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }

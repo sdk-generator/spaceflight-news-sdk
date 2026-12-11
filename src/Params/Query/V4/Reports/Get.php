@@ -6,30 +6,7 @@ namespace SpaceflightNewsSDK\Params\Query\V4\Reports;
 
 final class Get extends \SDKGenerator\Runtime\QueryParams
 {
-    public const array OPERATION_FIELDS = [
-        'query' => [
-            'limit' => 'limit',
-            'news_site' => 'news_site',
-            'news_site_exclude' => 'news_site_exclude',
-            'offset' => 'offset',
-            'ordering' => 'ordering',
-            'published_at_gt' => 'published_at_gt',
-            'published_at_gte' => 'published_at_gte',
-            'published_at_lt' => 'published_at_lt',
-            'published_at_lte' => 'published_at_lte',
-            'search' => 'search',
-            'summary_contains' => 'summary_contains',
-            'summary_contains_all' => 'summary_contains_all',
-            'summary_contains_one' => 'summary_contains_one',
-            'title_contains' => 'title_contains',
-            'title_contains_all' => 'title_contains_all',
-            'title_contains_one' => 'title_contains_one',
-            'updated_at_gt' => 'updated_at_gt',
-            'updated_at_gte' => 'updated_at_gte',
-            'updated_at_lt' => 'updated_at_lt',
-            'updated_at_lte' => 'updated_at_lte',
-        ],
-    ];
+    protected const bool USES_WIRE_ATTRIBUTES = false;
 
     protected const array SERIALIZATION = [
         'ordering' => 'csv',

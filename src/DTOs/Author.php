@@ -28,6 +28,7 @@ final class Author extends \SDKGenerator\Runtime\DTO
     {
         match ($name) {
             'name' => is_string($value) ? $this->name = $value : parent::assignMember($name, $value),
+            'socials' => $value === null || $value instanceof \stdClass ? $this->socials = $value === null ? null : new \SpaceflightNewsSDK\DTOs\Author\SocialsDTO($value) : parent::assignMember($name, $value),
             default => parent::assignMember($name, $value),
         };
     }
