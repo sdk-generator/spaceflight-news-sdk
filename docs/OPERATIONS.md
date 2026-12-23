@@ -10,13 +10,13 @@ use \SpaceflightNewsSDK\DTOs\Author\Socials;
 
 ## Enum example
 
-Items of [`ReportsListQueryOrdering`](../src/Collections/ReportsListQueryOrdering.php) use [`Ordering`](../src/Enums/Ordering.php). The following Runtime 4 example uses the wire value `-published_at`.
+Items of [`ReportsListQueryOrdering`](../src/Collections/ReportsListQueryOrdering.php) use [`QueryOrdering`](../src/Enums/V4/Reports/Get/QueryOrdering.php). The following Runtime 4 example uses the wire value `-published_at`.
 
 ```php
 use \SpaceflightNewsSDK\Collections\ReportsListQueryOrdering;
-use \SpaceflightNewsSDK\Enums\Ordering;
+use \SpaceflightNewsSDK\Enums\V4\Reports\Get\QueryOrdering;
 
-$values = new ReportsListQueryOrdering([Ordering::PublishedAt]);
+$values = new ReportsListQueryOrdering([QueryOrdering::PublishedAt]);
 ```
 
 ## Published Runtime 3 operations

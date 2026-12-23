@@ -9,12 +9,12 @@ use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SpaceflightNewsSDK\SpaceflightNewsSDK;
 use \SpaceflightNewsSDK\DTOs\{Article, PaginatedArticleList};
-use \SpaceflightNewsSDK\Query\EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPub08d1989667ed1c94;
+use \SpaceflightNewsSDK\Query\ArticlesListQuery;
 
 final class V4ArticlesApi extends SpaceflightNewsSDK
 {
     public static function get(
-        ?EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPub08d1989667ed1c94 $query = null,
+        ?ArticlesListQuery $query = null,
         ?Connector $connector = null,
     ): PaginatedArticleList {
         return self::call(

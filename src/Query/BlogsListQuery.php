@@ -4,12 +4,9 @@ declare(strict_types=1);
 namespace SpaceflightNewsSDK\Query;
 
 use \SDKRuntime\Request\QueryParams;
-use \SpaceflightNewsSDK\Collections\{
-    EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPubbb21ad90598bc159,
-    Integers, Strings
-};
+use \SpaceflightNewsSDK\Collections\{BlogsListQueryOrdering, Integers, Strings};
 
-final class EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPub08d1989667ed1c94 extends QueryParams
+final class BlogsListQuery extends QueryParams
 {
     protected const array CSV = [
         'event',
@@ -35,7 +32,7 @@ final class EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOf
 
     public int $offset;
 
-    public EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPubbb21ad90598bc159 $ordering;
+    public BlogsListQueryOrdering $ordering;
 
     public string $published_at_gt;
 

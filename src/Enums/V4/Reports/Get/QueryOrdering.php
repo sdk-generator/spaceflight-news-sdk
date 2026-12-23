@@ -1,9 +1,9 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\Enums;
+namespace SpaceflightNewsSDK\Enums\V4\Reports\Get;
 
-enum Ordering: string
+enum QueryOrdering: string
 {
     case PublishedAt = '-published_at';
     case UpdatedAt = '-updated_at';
