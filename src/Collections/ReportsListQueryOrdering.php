@@ -1,0 +1,12 @@
+<?php
+declare(strict_types=1);
+
+namespace SpaceflightNewsSDK\Collections;
+
+use \SpaceflightNewsSDK\Enums\EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPuba8a962ff73507650;
+use \TypedArray\TypedCollection;
+
+final class ReportsListQueryOrdering extends TypedCollection
+{
+    protected EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPuba8a962ff73507650 $type;
+}
