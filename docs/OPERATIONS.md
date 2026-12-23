@@ -1,5 +1,18 @@
 # Spaceflight News SDK for PHP: operations
 
+## Enum example
+
+Items of [`ReportsListQueryOrdering`](../src/Collections/ReportsListQueryOrdering.php) use [`Ordering`](../src/Enums/Ordering.php). The following Runtime 4 example uses the wire value `-published_at`.
+
+```php
+use \SpaceflightNewsSDK\Collections\ReportsListQueryOrdering;
+use \SpaceflightNewsSDK\Enums\Ordering;
+
+$values = new ReportsListQueryOrdering([Ordering::PublishedAt]);
+```
+
+## Published Runtime 3 operations
+
 7 operations. Each is a static method of a facade class (`SpaceflightNewsSDK\...`); configure the SDK once with `SpaceflightNewsAPISDK::configure()`, then call them. The same operations are available on a connection object: `Client::connect($configuration)->resource(ResourceClass::class)`.
 
 | Operation | HTTP | Path | Call |

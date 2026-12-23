@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\Collections;
 
-use \SpaceflightNewsSDK\Enums\EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPuba8a962ff73507650;
+use \SpaceflightNewsSDK\Enums\Ordering;
 use \TypedArray\TypedCollection;
 
 final class EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPubbb21ad90598bc159 extends TypedCollection
 {
-    protected EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPuba8a962ff73507650 $type;
+    protected Ordering $type;
 }

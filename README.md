@@ -11,6 +11,10 @@ Search and filter articles, blogs and reports about spaceflight from dozens of n
 
 > Unofficial. Not affiliated with, endorsed by or supported by The Space Devs. See [NOTICE.md](NOTICE.md).
 
+## Runtime 4 preview
+
+Use [`Ordering`](docs/OPERATIONS.md#enum-example) for `ReportsListQueryOrdering`. The sections below describe the published Runtime 3 package.
+
 ## Why this SDK
 
 - Free API without a key: install and call.
