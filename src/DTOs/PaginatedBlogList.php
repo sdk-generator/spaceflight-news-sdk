@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\DTO;
+namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;

@@ -1,11 +1,11 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\DTO;
+namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Models\DTO;
 
-final class AuthorSocials extends DTO
+final class Socials extends DTO
 {
     public string $bluesky;
 

@@ -1,19 +1,19 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\DTO;
+namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
-use \SpaceflightNewsSDK\Collections\{BlogAuthors, BlogEvents, BlogLaunches};
+use \SpaceflightNewsSDK\Collections\{ArticleAuthors, ArticleEvents, ArticleLaunches};
 
-final class Blog extends DTO
+final class Article extends DTO
 {
     #[Required]
-    public BlogAuthors $authors;
+    public ArticleAuthors $authors;
 
     #[Required]
-    public BlogEvents $events;
+    public ArticleEvents $events;
 
     public bool $featured;
 
@@ -24,7 +24,7 @@ final class Blog extends DTO
     public string $image_url;
 
     #[Required]
-    public BlogLaunches $launches;
+    public ArticleLaunches $launches;
 
     #[ResponseOnly]
     public string $news_site;

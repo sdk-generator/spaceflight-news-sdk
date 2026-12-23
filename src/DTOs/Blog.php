@@ -1,16 +1,21 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\DTO;
+namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
-use \SpaceflightNewsSDK\Collections\ReportAuthors;
+use \SpaceflightNewsSDK\Collections\{BlogAuthors, BlogEvents, BlogLaunches};
 
-final class Report extends DTO
+final class Blog extends DTO
 {
     #[Required]
-    public ReportAuthors $authors;
+    public BlogAuthors $authors;
+
+    #[Required]
+    public BlogEvents $events;
+
+    public bool $featured;
 
     #[ResponseOnly]
     public int $id;
@@ -18,12 +23,16 @@ final class Report extends DTO
     #[Required, Length(max: 500)]
     public string $image_url;
 
+    #[Required]
+    public BlogLaunches $launches;
+
     #[ResponseOnly]
     public string $news_site;
 
     #[Required]
     public string $published_at;
 
+    #[Required]
     public string $summary;
 
     #[Required, Length(max: 500)]

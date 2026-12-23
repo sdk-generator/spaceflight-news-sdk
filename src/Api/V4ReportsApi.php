@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SpaceflightNewsSDK\SpaceflightNewsSDK;
-use \SpaceflightNewsSDK\DTO\{PaginatedReportList, Report};
+use \SpaceflightNewsSDK\DTOs\{PaginatedReportList, Report};
 use \SpaceflightNewsSDK\Query\ReportsListQuery;
 
 final class V4ReportsApi extends SpaceflightNewsSDK

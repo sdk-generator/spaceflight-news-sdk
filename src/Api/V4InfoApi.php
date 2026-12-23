@@ -7,7 +7,7 @@ use \UnexpectedValueException;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SpaceflightNewsSDK\SpaceflightNewsSDK;
-use \SpaceflightNewsSDK\DTO\Info;
+use \SpaceflightNewsSDK\DTOs\Info;
 
 final class V4InfoApi extends SpaceflightNewsSDK
 {

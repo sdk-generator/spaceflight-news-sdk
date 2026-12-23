@@ -8,7 +8,7 @@ use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SpaceflightNewsSDK\SpaceflightNewsSDK;
-use \SpaceflightNewsSDK\DTO\{Article, PaginatedArticleList};
+use \SpaceflightNewsSDK\DTOs\{Article, PaginatedArticleList};
 use \SpaceflightNewsSDK\Query\EventHasEventHasLaunchIsFeaturedLaunchLimitNewsSiteNewsSiteExcludeOffsetOrderingPublishedAtGtPub08d1989667ed1c94;
 
 final class V4ArticlesApi extends SpaceflightNewsSDK

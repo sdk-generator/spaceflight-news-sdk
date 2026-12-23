@@ -1,13 +1,13 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\DTO;
+namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SpaceflightNewsSDK\Collections\PaginatedArticleListResults;
+use \SpaceflightNewsSDK\Collections\PaginatedReportListResults;
 
-final class PaginatedArticleList extends DTO
+final class PaginatedReportList extends DTO
 {
     #[Required]
     public int $count;
@@ -17,5 +17,5 @@ final class PaginatedArticleList extends DTO
     public ?string $previous;
 
     #[Required]
-    public PaginatedArticleListResults $results;
+    public PaginatedReportListResults $results;
 }

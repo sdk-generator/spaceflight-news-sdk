@@ -1,5 +1,13 @@
 # Spaceflight News SDK for PHP: operations
 
+## DTO imports
+
+In the Runtime 4 preview, named DTOs follow the schema hierarchy. Inline DTOs follow the route and HTTP verb. See [`Socials`](../src/DTOs/Author/Socials.php) in this SDK.
+
+```php
+use \SpaceflightNewsSDK\DTOs\Author\Socials;
+```
+
 ## Enum example
 
 Items of [`ReportsListQueryOrdering`](../src/Collections/ReportsListQueryOrdering.php) use [`Ordering`](../src/Enums/Ordering.php). The following Runtime 4 example uses the wire value `-published_at`.
