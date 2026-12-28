@@ -1,15 +1,21 @@
 <?php
-
 declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\DTOs;
 
-final class Socials extends \SDKGenerator\Runtime\DTO
+use \SDKRuntime\Models\DTO;
+
+final class Socials extends DTO
 {
-    public \SpaceflightNewsSDK\DTOs\Socials\BlueskyDTO $bluesky;
-    public \SpaceflightNewsSDK\DTOs\Socials\InstagramDTO $instagram;
-    public \SpaceflightNewsSDK\DTOs\Socials\LinkedinDTO $linkedin;
-    public \SpaceflightNewsSDK\DTOs\Socials\MastodonDTO $mastodon;
-    public \SpaceflightNewsSDK\DTOs\Socials\XDTO $x;
-    public \SpaceflightNewsSDK\DTOs\Socials\YoutubeDTO $youtube;
+    public string $bluesky;
+
+    public string $instagram;
+
+    public string $linkedin;
+
+    public string $mastodon;
+
+    public string $x;
+
+    public string $youtube;
 }

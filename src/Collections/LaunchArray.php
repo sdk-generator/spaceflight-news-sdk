@@ -1,11 +1,12 @@
 <?php
-
 declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\Collections;
 
-/** @extends \TypedArray\TypedArray<\SpaceflightNewsSDK\DTOs\Launch> */
-final class LaunchArray extends \TypedArray\TypedArray
+use \SpaceflightNewsSDK\DTOs\Launch;
+use \TypedArray\TypedCollection;
+
+final class LaunchArray extends TypedCollection
 {
-    protected string $expected_type = \SpaceflightNewsSDK\DTOs\Launch::class;
+    protected Launch $type;
 }
