@@ -1,30 +1,30 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\Api;
+namespace SpaceflightNewsSDK\Api\V4;
 
 use \UnexpectedValueException;
 use \SDKClient\Methods;
 use \SDKRuntime\Connector;
 use \SDKRuntime\Request\UriParams;
 use \SpaceflightNewsSDK\SpaceflightNewsSDK;
-use \SpaceflightNewsSDK\DTOs\{PaginatedReportList, Report};
-use \SpaceflightNewsSDK\Query\ReportsListQuery;
+use \SpaceflightNewsSDK\DTOs\{Blog, PaginatedBlogList};
+use \SpaceflightNewsSDK\Query\V4\Blogs\Get;
 
-final class V4ReportsApi extends SpaceflightNewsSDK
+final class BlogsApi extends SpaceflightNewsSDK
 {
     public static function get(
-        ?ReportsListQuery $query = null,
+        ?Get $query = null,
         ?Connector $connector = null,
-    ): PaginatedReportList {
+    ): PaginatedBlogList {
         return self::call(
             method: Methods::GET,
-            uri: '/v4/reports/',
+            uri: '/v4/blogs/',
             query: $query,
             requirements: [
                 [],
             ],
-            responses: [200 => PaginatedReportList::class],
+            responses: [200 => PaginatedBlogList::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
     }
@@ -32,15 +32,15 @@ final class V4ReportsApi extends SpaceflightNewsSDK
     public static function getById(
         int $id,
         ?Connector $connector = null,
-    ): Report {
+    ): Blog {
         return self::call(
             method: Methods::GET,
-            uri: '/v4/reports/{id}/',
+            uri: '/v4/blogs/{id}/',
             path: new UriParams(['id' => $id]),
             requirements: [
                 [],
             ],
-            responses: [200 => Report::class],
+            responses: [200 => Blog::class],
             connector: self::connection($connector),
         ) ?? throw new UnexpectedValueException('Missing response body.');
     }

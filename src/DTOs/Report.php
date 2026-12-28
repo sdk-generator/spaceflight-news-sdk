@@ -5,12 +5,12 @@ namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
-use \SpaceflightNewsSDK\Collections\ReportAuthors;
+use \SpaceflightNewsSDK\Collections\AuthorArray;
 
 final class Report extends DTO
 {
     #[Required]
-    public ReportAuthors $authors;
+    public AuthorArray $authors;
 
     #[ResponseOnly]
     public int $id;

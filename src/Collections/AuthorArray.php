@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 namespace SpaceflightNewsSDK\Collections;
 
-use \SpaceflightNewsSDK\DTOs\Event;
+use \SpaceflightNewsSDK\DTOs\Author;
 use \TypedArray\TypedCollection;
 
-final class BlogEvents extends TypedCollection
+final class AuthorArray extends TypedCollection
 {
-    protected Event $type;
+    protected Author $type;
 }

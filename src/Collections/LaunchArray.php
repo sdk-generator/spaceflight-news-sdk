@@ -6,7 +6,7 @@ namespace SpaceflightNewsSDK\Collections;
 use \SpaceflightNewsSDK\DTOs\Launch;
 use \TypedArray\TypedCollection;
 
-final class BlogLaunches extends TypedCollection
+final class LaunchArray extends TypedCollection
 {
     protected Launch $type;
 }

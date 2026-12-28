@@ -15,7 +15,7 @@ Search and filter articles, blogs and reports about spaceflight from dozens of n
 
 Import [`Socials`](docs/OPERATIONS.md#dto-imports) from `SpaceflightNewsSDK\DTOs\Author`.
 
-Use [`QueryOrdering`](docs/OPERATIONS.md#enum-example) for `ReportsListQueryOrdering`. The sections below describe the published Runtime 3 package.
+Use [`QueryOrdering`](docs/OPERATIONS.md#enum-example) to sort reports. The sections below describe the published Runtime 3 package.
 
 ## Why this SDK
 

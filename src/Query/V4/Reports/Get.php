@@ -1,28 +1,16 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\Query;
+namespace SpaceflightNewsSDK\Query\V4\Reports;
 
 use \SDKRuntime\Request\QueryParams;
-use \SpaceflightNewsSDK\Collections\{BlogsListQueryOrdering, Integers, Strings};
+use \SpaceflightNewsSDK\Collections\V4\Reports\Get\Query\Ordering;
 
-final class BlogsListQuery extends QueryParams
+final class Get extends QueryParams
 {
     protected const array CSV = [
-        'event',
-        'launch',
         'ordering',
     ];
-
-    public Integers $event;
-
-    public bool $has_event;
-
-    public bool $has_launch;
-
-    public bool $is_featured;
-
-    public Strings $launch;
 
     public int $limit;
 
@@ -32,7 +20,7 @@ final class BlogsListQuery extends QueryParams
 
     public int $offset;
 
-    public BlogsListQueryOrdering $ordering;
+    public Ordering $ordering;
 
     public string $published_at_gt;
 

@@ -1,12 +1,13 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\Query;
+namespace SpaceflightNewsSDK\Query\V4\Blogs;
 
 use \SDKRuntime\Request\QueryParams;
-use \SpaceflightNewsSDK\Collections\{ArticlesListQueryOrdering, Integers, Strings};
+use \SpaceflightNewsSDK\Collections\{Integers, Strings};
+use \SpaceflightNewsSDK\Collections\V4\Blogs\Get\Query\Ordering;
 
-final class ArticlesListQuery extends QueryParams
+final class Get extends QueryParams
 {
     protected const array CSV = [
         'event',
@@ -32,7 +33,7 @@ final class ArticlesListQuery extends QueryParams
 
     public int $offset;
 
-    public ArticlesListQueryOrdering $ordering;
+    public Ordering $ordering;
 
     public string $published_at_gt;
 

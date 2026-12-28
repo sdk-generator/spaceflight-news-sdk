@@ -6,7 +6,7 @@ namespace SpaceflightNewsSDK\Collections;
 use \SpaceflightNewsSDK\DTOs\Article;
 use \TypedArray\TypedCollection;
 
-final class PaginatedArticleListResults extends TypedCollection
+final class ArticleArray extends TypedCollection
 {
     protected Article $type;
 }

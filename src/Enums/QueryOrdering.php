@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\Enums\V4\Reports\Get;
+namespace SpaceflightNewsSDK\Enums;
 
 enum QueryOrdering: string
 {

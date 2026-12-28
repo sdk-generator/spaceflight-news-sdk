@@ -5,7 +5,7 @@ namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SpaceflightNewsSDK\Collections\PaginatedReportListResults;
+use \SpaceflightNewsSDK\Collections\ReportArray;
 
 final class PaginatedReportList extends DTO
 {
@@ -17,5 +17,5 @@ final class PaginatedReportList extends DTO
     public ?string $previous;
 
     #[Required]
-    public PaginatedReportListResults $results;
+    public ReportArray $results;
 }

@@ -5,15 +5,15 @@ namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
-use \SpaceflightNewsSDK\Collections\{BlogAuthors, BlogEvents, BlogLaunches};
+use \SpaceflightNewsSDK\Collections\{AuthorArray, EventArray, LaunchArray};
 
 final class Blog extends DTO
 {
     #[Required]
-    public BlogAuthors $authors;
+    public AuthorArray $authors;
 
     #[Required]
-    public BlogEvents $events;
+    public EventArray $events;
 
     public bool $featured;
 
@@ -24,7 +24,7 @@ final class Blog extends DTO
     public string $image_url;
 
     #[Required]
-    public BlogLaunches $launches;
+    public LaunchArray $launches;
 
     #[ResponseOnly]
     public string $news_site;

@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-namespace SpaceflightNewsSDK\Api;
+namespace SpaceflightNewsSDK\Api\V4;
 
 use \UnexpectedValueException;
 use \SDKClient\Methods;
@@ -9,7 +9,7 @@ use \SDKRuntime\Connector;
 use \SpaceflightNewsSDK\SpaceflightNewsSDK;
 use \SpaceflightNewsSDK\DTOs\Info;
 
-final class V4InfoApi extends SpaceflightNewsSDK
+final class InfoApi extends SpaceflightNewsSDK
 {
     public static function get(
         ?Connector $connector = null,

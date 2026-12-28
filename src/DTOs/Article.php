@@ -5,15 +5,15 @@ namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\{Length, Required, ResponseOnly};
 use \SDKRuntime\Models\DTO;
-use \SpaceflightNewsSDK\Collections\{ArticleAuthors, ArticleEvents, ArticleLaunches};
+use \SpaceflightNewsSDK\Collections\{AuthorArray, EventArray, LaunchArray};
 
 final class Article extends DTO
 {
     #[Required]
-    public ArticleAuthors $authors;
+    public AuthorArray $authors;
 
     #[Required]
-    public ArticleEvents $events;
+    public EventArray $events;
 
     public bool $featured;
 
@@ -24,7 +24,7 @@ final class Article extends DTO
     public string $image_url;
 
     #[Required]
-    public ArticleLaunches $launches;
+    public LaunchArray $launches;
 
     #[ResponseOnly]
     public string $news_site;

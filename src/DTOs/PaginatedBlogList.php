@@ -5,7 +5,7 @@ namespace SpaceflightNewsSDK\DTOs;
 
 use \SDKRuntime\Attributes\Required;
 use \SDKRuntime\Models\DTO;
-use \SpaceflightNewsSDK\Collections\PaginatedBlogListResults;
+use \SpaceflightNewsSDK\Collections\BlogArray;
 
 final class PaginatedBlogList extends DTO
 {
@@ -17,5 +17,5 @@ final class PaginatedBlogList extends DTO
     public ?string $previous;
 
     #[Required]
-    public PaginatedBlogListResults $results;
+    public BlogArray $results;
 }
